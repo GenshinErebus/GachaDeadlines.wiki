@@ -95,27 +95,27 @@ Configures Git identity and pushes modified index.html back to repository.
 | [skip ci] commit message | Prevent workflow recursion | Stops infinite loop where workflow triggers itself endlessly |
 
 ---
+## Automation Architecture Diagram
 
-## Automation Architecture Diagrampush to script.js
-↓
-GitHub Actions triggered (on: push, paths: script.js)
-↓
-ubuntu-latest runner provisioned
-↓
-
-Checkout code (actions/checkout@v4)
-↓
-Generate timestamp + commit hash (bash commands)
-↓
-Inject via sed (replace markers in index.html)
-↓
-Configure git identity (github-actions[bot])
-↓
-Stage + commit + push (conditional check)
-↓
+push to script.js  
+↓  
+GitHub Actions triggered (on: push, paths: script.js)  
+↓  
+ubuntu-latest runner provisioned  
+↓  
+1. Checkout code (actions/checkout@v4)  
+↓  
+2. Generate timestamp + commit hash (bash commands)  
+↓  
+3. Inject via sed (replace markers in index.html)  
+↓  
+4. Configure git identity (github-actions[bot])  
+↓  
+5. Stage + commit + push (conditional check)  
+↓  
 index.html updated in repo → Deployment refresh
 
----
+</center>
 
 ## Edge Case Handling
 
