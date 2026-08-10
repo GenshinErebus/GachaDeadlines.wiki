@@ -2,13 +2,13 @@
 
 This page documents the search engine indexing configuration, URL discovery structure, and SEO metadata line by line for the Gacha Deadlines Tracker.
 
-## XML Declaration and Namespace (Lines 1-2)
+## 📄 XML Declaration and Namespace (Lines 1-2)
 
 Defines the file format and sitemap protocol version. Line 1 declares XML 1.0 compliance with UTF-8 character encoding. Required for all valid XML documents to ensure proper parsing across systems.
 
 Line 2 opens root element for Sitemap Protocol 0.9. The xmlns attribute registers the official Google sitemaps namespace, validating against search engine standards.
 
-## Main URL Entry (Lines 3-10)
+## 🌐 Main URL Entry (Lines 3-10)
 
 Single-page declaration for the site's homepage. Location Tag on Line 4 specifies absolute canonical URL that search engines should crawl. Value: https://genshinerebus.github.io/GachaDeadlines/
 
@@ -20,7 +20,7 @@ Priority Weight on Line 7 sets relative importance among site URLs. Value: 1.0 (
 
 Closing Tags on Lines 8-10 close url and urlset elements properly. Required for valid XML structure.
 
-## Sitemap Architecture Summary
+## 📊 Sitemap Architecture Summary
 
 Protocol Version: Sitemap 0.9 - Official Google/Bing standard. Total URLs: 1 - Single-page application structure.
 
@@ -28,7 +28,7 @@ Canonical URL: GitHub Pages domain - Hosted on github.io. Update Frequency: Dail
 
 Priority: 1.0 - Highest ranking signal.
 
-## SEO Impact
+## 📈 SEO Impact
 
 XML Format - Machine-readable for crawler automation. Lastmod Tag - Signals freshness, improves crawl rate.
 
@@ -36,13 +36,13 @@ Priority 1.0 - Maximizes visibility in search index. Changefreq Daily - Encourag
 
 Absolute Path - Prevents canonical URL confusion.
 
-## Edge Cases Handled
+## ⚠️ Edge Cases Handled
 
 Single-page SPA - One URL entry covers entire site. GitHub Pages hosting - Uses canonical github.io domain.
 
 Frequent content updates - Daily changefreq signals activity. New site launch - High priority accelerates initial indexing.
 
-## Critical Implementation Notes
+## 🔒 Critical Implementation Notes
 
 Sitemap must be accessible at root level for automatic discovery. Submit sitemap via Google Search Console for faster indexing.
 
@@ -50,7 +50,7 @@ Update lastmod value whenever event data in script.js changes. Single-entry site
 
 UTF-8 encoding supports special characters in URLs.
 
-## Maintenance Recommendations
+## 📌 Maintenance Recommendations
 
 Verify sitemap accessibility - Frequency: Weekly - Visit https://genshinerebus.github.io/GachaDeadlines/sitemap.xml
 
