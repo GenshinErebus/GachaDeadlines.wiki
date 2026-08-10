@@ -10,10 +10,10 @@ This technical wiki serves as a line-by-line developer guide for the Gacha Deadl
 
 | File | Purpose | Documentation Link |
 |------|---------|-------------------|
-| `.github/workflows/test42` | CI/CD pipeline configuration | [View Actions Workflow](test42-walkthrough) |
-| `.nojekyll` | Disables Jekyll build process for GitHub Pages | [View .nojekyll Guide](nojekyll-guide) |
-| `CONTRIBUTING.md` | Contribution guidelines & JSON structures | [View Contributor Guidelines](contributing-guidelines) |
-| `README.md` | High-level project overview & landing page | [View README Documentation](readme-documentation) |
+| `.github/workflows/update-date.yml` | CI/CD pipeline configuration | [[update-date workflow doc]] |
+| `.nojekyll` | Disables Jekyll build process for GitHub Pages | [[nojekyll guide]] |
+| `CONTRIBUTING.md` | Contribution guidelines & JSON structures | [[contributing guidelines]] |
+| `README.md` | High-level project overview & landing page | [[readme documentation]] |
 
 ---
 
@@ -21,9 +21,9 @@ This technical wiki serves as a line-by-line developer guide for the Gacha Deadl
 
 | File | Function | Technical Analysis |
 |------|----------|-------------------|
-| `index.html` | Semantic HTML5 layout & DOM injection points | [View index.html Walkthrough](index-html-walkthrough) |
-| `style.css` | CSS variables, utility classes, responsive media queries | [View style.css Walkthrough](style-css-walkthrough) |
-| `script.js` | JavaScript logic, global state, time-calculation functions | [View script.js Walkthrough](script-js-walkthrough) |
+| `index.html` | Semantic HTML5 layout & DOM injection points | [[index html walkthrough]] |
+| `style.css` | CSS variables, utility classes, responsive media queries | [[style css walkthrough]] |
+| `script.js` | JavaScript logic, global state, time-calculation functions | [[script js walkthrough]] |
 
 ---
 
@@ -45,15 +45,15 @@ This technical wiki serves as a line-by-line developer guide for the Gacha Deadl
 
 | File | Analysis Scope |
 |------|---------------|
-| `site.webmanifest` | [View Webmanifest Parameters](webmanifest-parameters) – PWA manifest, theme colors, display modes |
-| `sitemap.xml` | [View Sitemap Structure](sitemap-structure) – Search engine indexing schema |
+| `site.webmanifest` | [[webmanifest parameters]] – PWA manifest, theme colors, display modes |
+| `sitemap.xml` | [[sitemap structure]] – Search engine indexing schema |
 
 ---
 
 > ### 📚 Wiki Navigation Guide
 >
 > - **Home** — This page (repository architecture overview)
-> - **script js** — Complete line-by-line JavaScript documentation (countdown engine, timezone logic, event database)
+> - **script js walkthrough** — Complete line-by-line JavaScript documentation (countdown engine, timezone logic, event database)
 > - **Additional pages** — Coming soon for `index.html` and `style.css` deep dives
 
 ---
