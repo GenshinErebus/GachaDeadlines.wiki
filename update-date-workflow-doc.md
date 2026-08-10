@@ -4,7 +4,7 @@ This page documents the GitHub Actions CI/CD workflow automation, automated time
 
 ---
 
-## Workflow Metadata and Permissions (Lines 1–4)
+## 🔧 Workflow Metadata and Permissions (Lines 1–4)
 
 Defines workflow name and repository access permissions.
 
@@ -13,7 +13,7 @@ Defines workflow name and repository access permissions.
 
 ---
 
-## Trigger Conditions (Lines 6–9)
+## 🎯 Trigger Conditions (Lines 6–9)
 
 Specifies when the workflow executes automatically.
 
@@ -23,7 +23,7 @@ Specifies when the workflow executes automatically.
 
 ---
 
-## Job Configuration (Lines 11–13)
+## 📋 Job Configuration (Lines 11–13)
 
 Declares the automation job and execution environment.
 
@@ -33,7 +33,7 @@ Declares the automation job and execution environment.
 
 ---
 
-## Step 1: Repository Checkout (Lines 14–20)
+## 📦 Step 1: Repository Checkout (Lines 14–20)
 
 Clones repository code into runner workspace and configures authentication.
 
@@ -43,17 +43,17 @@ Clones repository code into runner workspace and configures authentication.
 
 ---
 
-## Step 2: Date Injection and Version Update (Lines 22–31)
+## 🔄 Step 2: Date Injection and Version Update (Lines 22–31)
 
 Executes shell commands to insert timestamp and update cache-busting version parameters.
 
-### Environment Variable Initialization (Lines 23–26)
+### 🌍 Environment Variable Initialization (Lines 23–26)
 
 *   Line 23 (CURRENT_DATE): Generates UTC-formatted date string using Unix date command. Output example: Updated 10 August 2026.
 *   Line 24 (COMMIT_HASH): Extracts full 40-character SHA hash of current commit using GitHub Actions context variable.
 *   Line 25 (SHORT_HASH): Slices first 7 characters from commit hash for brevity. Example: f637c67.
 
-### SED String Replacement Commands (Lines 27–30)
+### 🔤 SED String Replacement Commands (Lines 27–30)
 
 *   sed -i: Stream editor command with in-place file modification. Edits index.html directly without temporary files.
 *   Line 27 (Timestamp Update): Finds line containing LAST_UPDATE_HERE comment marker, replaces entire line with full p tag block.
@@ -62,20 +62,20 @@ Executes shell commands to insert timestamp and update cache-busting version par
 
 ---
 
-## Step 3: Commit and Push Changes (Lines 31–43)
+## 💾 Step 3: Commit and Push Changes (Lines 31–43)
 
 Configures Git identity and pushes modified index.html back to repository.
 
-### Environment Variable Setup (Lines 32–35)
+### 🌍 Environment Variable Setup (Lines 32–35)
 
 *   BYPASS_TOKEN: Secret value passed from GitHub Secrets store, used for git authentication during push.
 *   REPO_PATH: Current repository path from context variable.
 
-### Git Configuration (Lines 37–40)
+### 🌳 Git Configuration (Lines 37–40)
 
 *   Lines 37–38: Sets global Git user identity to official GitHub bot account (github-actions[bot]).
 
-### Staging and Conditional Push (Lines 41–51)
+### 📤 Staging and Conditional Push (Lines 41–51)
 
 *   Line 41 (git add index.html): Prepends changes to staging area for next commit operation.
 *   Line 43 (if git diff-index): Checks if staging area differs from HEAD commit.
@@ -85,7 +85,7 @@ Configures Git identity and pushes modified index.html back to repository.
 
 ---
 
-## Security Components
+## 🛡️ Security Components
 
 | Component | Purpose | Risk Mitigation |
 |-----------|---------|-----------------|
@@ -96,7 +96,7 @@ Configures Git identity and pushes modified index.html back to repository.
 
 ---
 
-## Automation Architecture Diagram
+## 🏛️ Automation Architecture Diagram
 
 push to script.js  
 ↓  
@@ -118,7 +118,7 @@ index.html updated in repo → Deployment refresh
 
 ---
 
-## Edge Case Handling
+## ⚠️ Edge Case Handling
 
 | Scenario | Behavior | Outcome |
 |----------|----------|---------|
@@ -130,7 +130,7 @@ index.html updated in repo → Deployment refresh
 
 ---
 
-## Critical Implementation Notes
+## 🔒 Critical Implementation Notes
 
 *   Recursive trigger prevention: skip ci in commit message essential to avoid infinite loop
 *   Timezone consistency: date -u ensures UTC alignment with script.js timestamp storage format
@@ -140,7 +140,7 @@ index.html updated in repo → Deployment refresh
 
 ---
 
-## Maintenance Recommendations
+## 📌 Maintenance Recommendations
 
 | Task | Frequency | Action |
 |------|-----------|--------|
