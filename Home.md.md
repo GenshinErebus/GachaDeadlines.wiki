@@ -1,29 +1,67 @@
-# Repository Architecture & File Directory
+# Technical Documentation Hub: `GachaDeadlines`
 
-This technical wiki serves as a line-by-line developer guide. Select a file from the repository structure below to view its detailed code walkthrough, functional analysis, and implementation details.
+This technical wiki serves as a line-by-line developer guide for the Gacha Deadlines Tracker. Select a file from the repository structure below to view its detailed code walkthrough, functional analysis, and implementation details.
 
 ---
 
-### 📂 Root Directory
+## 📂 Root Directory Overview
 
-#### ⚙️ Project Configuration & Workflows
-*   **`.github/workflows/`** – [[View Actions Workflow|github-workflows]] (Documentation for automated CI/CD pipelines, e.g., `test42`).
-*   **`.nojekyll`** – [[View .nojekyll Guide|nojekyll]] (Explanation of why this file bypasses the GitHub Pages Jekyll build process).
-*   **`CONTRIBUTING.md`** – [[View Contributor Guidelines|contributing-md]] (Guidelines, JSON structures, and rules for project contributors).
-*   **`README.md`** – [[View README Documentation|readme-md]] (The high-level project overview and repository landing page).
+### ⚙️ Project Configuration & Workflows
 
-#### 🌐 Core Web Files
-*   **`index.html`** – [[View index.html Walkthrough|index-html]] (Comprehensive walkthrough of the semantic HTML5 layout and DOM injection points).
-*   **`style.css`** – [[View style.css Walkthrough|style-css]] (Detailed analysis of CSS variables, utility classes, and responsive media queries).
-*   **`script.js`** – [[View script.js Walkthrough|script-js]] (Deep dive into the JavaScript logic, global state, and time-calculation functions).
+| File | Purpose | Documentation Link |
+|------|---------|-------------------|
+| `.github/workflows/test42` | CI/CD pipeline configuration | [View Actions Workflow](test42-walkthrough) |
+| `.nojekyll` | Disables Jekyll build process for GitHub Pages | [View .nojekyll Guide](nojekyll-guide) |
+| `CONTRIBUTING.md` | Contribution guidelines & JSON structures | [View Contributor Guidelines](contributing-guidelines) |
+| `README.md` | High-level project overview & landing page | [View README Documentation](readme-documentation) |
 
-#### 🖼️ Graphic Assets & Application Icons
-*   **`avatar.png`** – [[View Avatar Assets|avatar-png]] (Usage and resolution requirements for user avatars).
-*   **`favicon.ico`** – [[View Legacy Favicon|favicon-ico]] (The legacy browser shortcut icon configuration).
-*   **`favicon-16x16.png` & `favicon-32x32.png`** – [[View Standard Favicons|favicons-png]] (Standard web browser tab icons).
-*   **`android-chrome-192x192.png` & `android-chrome-512x512.png`** – [[View Android Icons|android-icons]] (High-resolution icons for Android devices and Chrome PWA installations).
-*   **`apple-touch-icon.png`** – [[View iOS Apple Icon|apple-touch-icon]] (iOS-specific web clip icon configuration for Apple devices).
+---
 
-#### 📑 SEO & Metadata
-*   **`site.webmanifest`** – [[View Webmanifest Parameters|site-webmanifest]] (Analysis of the PWA manifest parameters, theme colors, and display modes).
-*   **`sitemap.xml`** – [[View Sitemap Structure|sitemap-xml]] (Structure of the search engine indexing schema for GachaDeadlines).
+### 🌐 Core Web Files
+
+| File | Function | Technical Analysis |
+|------|----------|-------------------|
+| `index.html` | Semantic HTML5 layout & DOM injection points | [View index.html Walkthrough](index-html-walkthrough) |
+| `style.css` | CSS variables, utility classes, responsive media queries | [View style.css Walkthrough](style-css-walkthrough) |
+| `script.js` | JavaScript logic, global state, time-calculation functions | [View script.js Walkthrough](script-js-walkthrough) |
+
+---
+
+### 🖼️ Graphic Assets & Application Icons
+
+| Asset | Resolution | Purpose |
+|-------|------------|---------|
+| `avatar.png` | Variable | User avatar display |
+| `favicon.ico` | 16×16 / 32×32 | Legacy browser shortcut icon |
+| `favicon-16x16.png` | 16×16 | Standard web browser tab icon |
+| `favicon-32x32.png` | 32×32 | Standard web browser tab icon |
+| `android-chrome-192x192.png` | 192×192 | Android PWA installation |
+| `android-chrome-512x512.png` | 512×512 | Android PWA installation |
+| `apple-touch-icon.png` | 180×180 | iOS web clip icon |
+
+---
+
+### 📑 SEO & Metadata
+
+| File | Analysis Scope |
+|------|---------------|
+| `site.webmanifest` | [View Webmanifest Parameters](webmanifest-parameters) – PWA manifest, theme colors, display modes |
+| `sitemap.xml` | [View Sitemap Structure](sitemap-structure) – Search engine indexing schema |
+
+---
+
+> ### 📚 Wiki Navigation Guide
+>
+> - **Home** — This page (repository architecture overview)
+> - **script js** — Complete line-by-line JavaScript documentation (countdown engine, timezone logic, event database)
+> - **Additional pages** — Coming soon for `index.html` and `style.css` deep dives
+
+---
+
+> ### ⚠️ Technical Architecture Notes
+>
+> - Single-page application (SPA) architecture with dynamic DOM injection
+> - No server-side dependencies—fully client-side JavaScript operation
+> - Event data stored statically in `script.js` (requires manual updates)
+> - Timezone handling via regional offset calculator (`getGameOffset()`)
+> - CORS-free deployment (no external API calls required)
