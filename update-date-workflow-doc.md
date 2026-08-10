@@ -95,6 +95,7 @@ Configures Git identity and pushes modified index.html back to repository.
 | [skip ci] commit message | Prevent workflow recursion | Stops infinite loop where workflow triggers itself endlessly |
 
 ---
+
 ## Automation Architecture Diagram
 
 push to script.js  
@@ -115,7 +116,7 @@ ubuntu-latest runner provisioned
 ↓  
 index.html updated in repo → Deployment refresh
 
-</center>
+---
 
 ## Edge Case Handling
 
