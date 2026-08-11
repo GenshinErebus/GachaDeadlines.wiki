@@ -12,8 +12,8 @@ This technical wiki serves as a line-by-line developer guide for the Gacha Deadl
 |------|---------|-------------------|
 | `.github/workflows/update-date.yml` | CI/CD pipeline configuration | [[update-date workflow doc]] |
 | `.nojekyll` | Disables Jekyll build process for GitHub Pages | [[nojekyll guide]] |
-| `CONTRIBUTING.md` | Contribution guidelines & JSON structures | [[contributing guidelines]] |
-| `README.md` | High-level project overview & landing page | [[readme documentation]] |
+| `CONTRIBUTING.md` | Contribution guidelines & JSON structures |
+| `README.md` | High-level project overview & landing page |
 
 ---
 
